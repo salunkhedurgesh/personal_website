@@ -1,0 +1,41 @@
+# Cloudflare static-asset equivalents of the public HTML routes in .htaccess.
+# 200 rewrites serve the page while preserving the requested clean URL.
+# Use canonical asset URLs to avoid Cloudflare's automatic HTML redirects.
+
+# Main pages
+/about / 200
+/about/ / 200
+/publications /projects/main/publications/publications 200
+/publications/ /projects/main/publications/publications 200
+/experience /projects/main/experience/experience 200
+/experience/ /projects/main/experience/experience 200
+/researchprojects /projects/main/projects/projects 200
+/researchprojects/ /projects/main/projects/projects 200
+/personal /projects/personal/personal 200
+/personal/ /projects/personal/personal 200
+/blog /projects/personal/blog/blog 200
+/blog/ /projects/personal/blog/blog 200
+/hobbies /projects/personal/hobbies/hobbies 200
+/hobbies/ /projects/personal/hobbies/hobbies 200
+/travel /projects/personal/travel/travel 200
+/travel/ /projects/personal/travel/travel 200
+
+# ENG-654 course and modules
+/eng-654 /projects/epfl_course/ 200
+/eng-654/ /projects/epfl_course/ 200
+/eng-654/mod1 /projects/epfl_course/modules/module1/ 200
+/eng-654/mod1/ /projects/epfl_course/modules/module1/ 200
+/eng-654/mod2 /projects/epfl_course/modules/module2/ 200
+/eng-654/mod2/ /projects/epfl_course/modules/module2/ 200
+/eng-654/mod3 /projects/epfl_course/modules/module3/ 200
+/eng-654/mod3/ /projects/epfl_course/modules/module3/ 200
+/eng-654/mod4 /projects/epfl_course/modules/module4/ 200
+/eng-654/mod4/ /projects/epfl_course/modules/module4/ 200
+/eng-654/mod5 /projects/epfl_course/modules/module5/ 200
+/eng-654/mod5/ /projects/epfl_course/modules/module5/ 200
+
+# Public CNRS portal and research paper page
+/cnrs26 /projects/cnrs26/ 200
+/cnrs26/ /projects/cnrs26/ 200
+/ral25 /projects/journal_webpages/2025/ral25_salunkhe/ 200
+/ral25/ /projects/journal_webpages/2025/ral25_salunkhe/ 200

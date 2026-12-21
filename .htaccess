@@ -1,9 +1,6 @@
 RewriteEngine On
 DirectoryIndex index.html
 
-# Sthithpragya defense presentation
-RewriteRule ^projects/sthith_defense$ /projects/sthith_defense/ [R=301,L]
-
 # Redirect clean URL to real file path
 RewriteRule ^about/?$ /#home [R=301,NE,L]
 RewriteRule ^publications/?$ /#publications [R=301,NE,L]

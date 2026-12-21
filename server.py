@@ -99,11 +99,6 @@ def root():
     return send_from_directory(ROOT, 'index.html')
 
 
-@app.route('/projects/sthith_defense/')
-def sthith_defense():
-    return serve_site_file('projects/sthith_defense/index.html')
-
-
 @app.route('/projects/main/')
 def main_site():
     return serve_site_file('projects/main/index.html')

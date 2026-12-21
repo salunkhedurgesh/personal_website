@@ -1,5 +1,5 @@
-const image_path = '/projects/main/webpage_resources/images/';
-const page_path = '/projects/main/';
+const image_path = '/projects/old/webpage_resources/images/';
+const page_path = '/projects/old/';
 
 // Mapping of elements to update
 const elements = [

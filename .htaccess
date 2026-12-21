@@ -1,10 +1,16 @@
 RewriteEngine On
+DirectoryIndex index.html
+
+# Sthithpragya defense presentation
+RewriteRule ^projects/sthith_defense$ /projects/sthith_defense/ [R=301,L]
 
 # Redirect clean URL to real file path
-RewriteRule ^about$ index.html [L]
-RewriteRule ^publications$ projects/main/publications/publications.html [L]
-RewriteRule ^experience$ projects/main/experience/experience.html [L]
-RewriteRule ^researchprojects$ projects/main/projects/projects.html [L]
+RewriteRule ^about/?$ /#home [R=301,NE,L]
+RewriteRule ^publications/?$ /#publications [R=301,NE,L]
+RewriteRule ^experience$ projects/old/experience/experience.html [L]
+RewriteRule ^researchprojects/?$ /#projects [R=301,NE,L]
+RewriteRule ^teaching/?$ /#teaching [R=301,NE,L]
+RewriteRule ^projects/cnrs_site/?$ / [R=301,L]
 RewriteRule ^personal$ projects/personal/personal.html [L]
 RewriteRule ^blog$ projects/personal/blog/blog.html [L]
 RewriteRule ^hobbies$ projects/personal/hobbies/hobbies.html [L]

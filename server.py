@@ -21,10 +21,7 @@ CNRS26_SESSION_KEY = 'cnrs26_authenticated'
 # Trailing slashes in URLs are stripped automatically (matches cnrs1/? style).
 ROUTES = {
     # Main pages
-    'about': 'index.html',
-    'publications': 'projects/main/publications/publications.html',
-    'experience': 'projects/main/experience/experience.html',
-    'researchprojects': 'projects/main/projects/projects.html',
+    'experience': 'projects/old/experience/experience.html',
     'personal': 'projects/personal/personal.html',
     'blog': 'projects/personal/blog/blog.html',
     'hobbies': 'projects/personal/hobbies/hobbies.html',
@@ -45,6 +42,14 @@ ROUTES = {
     'cnrs7': 'projects/cnrs/cnrs_resources/ima25_salunkhe.pdf',
     # Research paper pages
     'ral25': 'projects/journal_webpages/2025/ral25_salunkhe/index.html',
+}
+
+SECTION_REDIRECTS = {
+    'about': '/#home',
+    'publications': '/#publications',
+    'researchprojects': '/#projects',
+    'teaching': '/#teaching',
+    'projects/cnrs_site': '/',
 }
 
 PROTECTED_SLUGS = {
@@ -94,6 +99,21 @@ def root():
     return send_from_directory(ROOT, 'index.html')
 
 
+@app.route('/projects/sthith_defense/')
+def sthith_defense():
+    return serve_site_file('projects/sthith_defense/index.html')
+
+
+@app.route('/projects/main/')
+def main_site():
+    return serve_site_file('projects/main/index.html')
+
+
+@app.route('/projects/old/')
+def old_site():
+    return serve_site_file('projects/old/index.html')
+
+
 @app.post('/cnrs26/login')
 def cnrs26_login():
     payload = request.get_json(silent=True) or request.form
@@ -126,6 +146,9 @@ def cnrs26_session_status():
 @app.route('/<path:slug>')
 def clean_url(slug):
     slug = slug.rstrip('/')
+
+    if slug in SECTION_REDIRECTS:
+        return redirect(SECTION_REDIRECTS[slug], code=301)
 
     if slug in PROTECTED_PATHS and not is_cnrs_authenticated():
         return cnrs_portal_redirect(request.path)

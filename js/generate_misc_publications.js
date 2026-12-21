@@ -83,16 +83,16 @@ function generateMiscPaperHTML({ id, title, authors, journal, short, year, doi, 
 
     const noteHTML = note ? `<br><span style="color: var(--halycon)">Note: </span><span>${note}</span>` : '';
     const abstractAction = abstract
-        ? `<a onclick="abstractClick('${id}_abstract')"><img src="/projects/main/webpage_resources/images/icon_abstract_dark.png" alt="abstract"></a>`
+        ? `<a onclick="abstractClick('${id}_abstract')"><img src="/projects/old/webpage_resources/images/icon_abstract_dark.png" alt="abstract"></a>`
         : '';
     const webAction = webLink
-        ? `<a href="${webLink}" target="_blank"><img src="/projects/main/webpage_resources/images/web_internet.png" alt="details"></a>`
+        ? `<a href="${webLink}" target="_blank"><img src="/projects/old/webpage_resources/images/web_internet.png" alt="details"></a>`
         : '';
 
     const actionsHTML = `
         <div class="action_row" id="${id}_paper">
-            ${iconButton(bibLink, '/projects/main/webpage_resources/images/icon_cite_dark.png', 'cite')}
-            ${iconButton(pdfLink, '/projects/main/webpage_resources/images/icon_download_dark.png', 'download')}
+            ${iconButton(bibLink, '/projects/old/webpage_resources/images/icon_cite_dark.png', 'cite')}
+            ${iconButton(pdfLink, '/projects/old/webpage_resources/images/icon_download_dark.png', 'download')}
             ${webAction}
             ${abstractAction}
         </div>`;
@@ -169,9 +169,9 @@ function renderMiscFromCSV(csvPath, containerId) {
 }
 
 function initMiscCSVSections() {
-    renderMiscFromCSV('/projects/main/publications/theses.csv', 'thesis');
-    renderMiscFromCSV('/projects/main/publications/talks.csv', 'talks');
-    renderMiscFromCSV('/projects/main/publications/books.csv', 'book_chapters');
+    renderMiscFromCSV('/projects/old/publications/theses.csv', 'thesis');
+    renderMiscFromCSV('/projects/old/publications/talks.csv', 'talks');
+    renderMiscFromCSV('/projects/old/publications/books.csv', 'book_chapters');
 }
 
 window.addEventListener('DOMContentLoaded', initMiscCSVSections);

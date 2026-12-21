@@ -454,21 +454,21 @@ a .mainicon {
 }
 
 #profile-pic {
-    content: url("/projects/main/webpage_resources/images/profile_pic.jpeg");
+    content: url("/projects/old/webpage_resources/images/profile_pic.jpeg");
     transition: 0.3s ease-in-out;
 }
 
 #profile-pic:hover {
-    content: url("/projects/main/webpage_resources/images/profile_pic_nino.png");
+    content: url("/projects/old/webpage_resources/images/profile_pic_nino.png");
 }
 
 #profile-pic-perso {
-    content: url("/projects/main/webpage_resources/images/profile_pic_nino.png");
+    content: url("/projects/old/webpage_resources/images/profile_pic_nino.png");
     transition: 0.3s ease-in-out;
 }
 
 #profile-pic-perso:hover {
-    content: url("/projects/main/webpage_resources/images/profile_pic.jpeg");
+    content: url("/projects/old/webpage_resources/images/profile_pic.jpeg");
 }
 
 

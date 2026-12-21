@@ -1,6 +1,20 @@
-# ENG-654 HTML Lecture Template
+# Durgesh Salunkhe's personal website
 
-This repository is a reusable HTML/CSS/JS lecture-deck template for **Kinematics-Grounded Motion Planning for Robots**.
+The domain homepage serves the CNRS website from `projects/main`. The previous
+homepage and its resources are archived under `projects/old/`.
+
+Edit the new site in `projects/main`, then run:
+
+```bash
+python3 projects/main/tools/stamp-assets.py
+```
+
+This refreshes asset versions and generates the root `index.html` with the correct
+asset paths. Deploy the repository root using the existing cPanel or Cloudflare
+configuration. The old homepage remains available at `/projects/old/`.
+
+The repository also contains the HTML/CSS/JS lecture-deck template for
+**Kinematics-Grounded Motion Planning for Robots** documented below.
 
 ## Run locally
 

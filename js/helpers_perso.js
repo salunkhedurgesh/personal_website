@@ -1,4 +1,4 @@
-const image_path = '/projects/main/webpage_resources/images/';
+const image_path = '/projects/old/webpage_resources/images/';
 const page_path = '/projects/personal/';
 
 // Mapping of elements to update

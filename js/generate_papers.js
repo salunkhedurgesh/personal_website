@@ -13,11 +13,11 @@ function generatePaperHTML({ id, title, authors, journal, short, year, doi, bibL
     const webHTML = webLink
         ? `<div class="action_row" style="text-align: center">
                     <div class="icon-container">
-                        <a href="#${id}_abstract"><img src="/projects/main/webpage_resources/images/blank.png" alt="blank"></a>
+                        <a href="#${id}_abstract"><img src="/projects/old/webpage_resources/images/blank.png" alt="blank"></a>
                         <span class="tooltip">blank</span>
                     </div>
                     <div class="icon-container">
-                        <a href="${webLink}" target="_blank"><img src="/projects/main/webpage_resources/images/web_internet.png" alt="details"></a>
+                        <a href="${webLink}" target="_blank"><img src="/projects/old/webpage_resources/images/web_internet.png" alt="details"></a>
                         <span class="tooltip">website</span>
                     </div>
                 </div>`
@@ -36,15 +36,15 @@ function generatePaperHTML({ id, title, authors, journal, short, year, doi, bibL
             <div>
                 <div class="action_row" id="${id}_paper">
                     <div class="icon-container">
-                        <a href="${bibHref}" target="_blank"><img src="/projects/main/webpage_resources/images/icon_cite_dark.png" alt="cite"></a>
+                        <a href="${bibHref}" target="_blank"><img src="/projects/old/webpage_resources/images/icon_cite_dark.png" alt="cite"></a>
                         <span class="tooltip">cite</span>
                     </div>
                     <div class="icon-container">
-                        <a href="${pdfHref}" target="_blank"><img src="/projects/main/webpage_resources/images/icon_download_dark.png" alt="download"></a>
+                        <a href="${pdfHref}" target="_blank"><img src="/projects/old/webpage_resources/images/icon_download_dark.png" alt="download"></a>
                         <span class="tooltip">download</span>
                     </div>
                     <div class="icon-container">
-                        <a onclick="abstractClick('${id}_abstract')"><img src="/projects/main/webpage_resources/images/icon_abstract_dark.png" alt="abstract"></a>
+                        <a onclick="abstractClick('${id}_abstract')"><img src="/projects/old/webpage_resources/images/icon_abstract_dark.png" alt="abstract"></a>
                         <span class="tooltip">abstract</span>
                     </div>
                 </div>
@@ -128,7 +128,7 @@ function parseCSV(text) {
 }
 
 // Fetch papers.csv, group by year, and render into #publication
-fetch('/projects/main/publications/papers.csv')
+fetch('/projects/old/publications/papers.csv')
     .then(r => {
         if (!r.ok) throw new Error('Failed to fetch papers.csv');
         return r.text();

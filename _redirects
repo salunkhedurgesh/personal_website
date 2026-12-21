@@ -3,14 +3,18 @@
 # Use canonical asset URLs to avoid Cloudflare's automatic HTML redirects.
 
 # Main pages
-/about / 200
-/about/ / 200
-/publications /projects/main/publications/publications 200
-/publications/ /projects/main/publications/publications 200
-/experience /projects/main/experience/experience 200
-/experience/ /projects/main/experience/experience 200
-/researchprojects /projects/main/projects/projects 200
-/researchprojects/ /projects/main/projects/projects 200
+/about /#home 301
+/about/ /#home 301
+/publications /#publications 301
+/publications/ /#publications 301
+/experience /projects/old/experience/experience 200
+/experience/ /projects/old/experience/experience 200
+/researchprojects /#projects 301
+/researchprojects/ /#projects 301
+/teaching /#teaching 301
+/teaching/ /#teaching 301
+/projects/cnrs_site / 301
+/projects/cnrs_site/ / 301
 /personal /projects/personal/personal 200
 /personal/ /projects/personal/personal 200
 /blog /projects/personal/blog/blog 200
@@ -39,3 +43,6 @@
 /cnrs26/ /projects/cnrs26/ 200
 /ral25 /projects/journal_webpages/2025/ral25_salunkhe/ 200
 /ral25/ /projects/journal_webpages/2025/ral25_salunkhe/ 200
+
+# Sthithpragya defense presentation
+/projects/sthith_defense /projects/sthith_defense/ 301

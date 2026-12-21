@@ -1,6 +1,8 @@
 .git/
 .github/
+.wrangler/
 **/.git/**
 node_modules/
 *.pack
 *.idx
+projects/sthith_defense/*.zip

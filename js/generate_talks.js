@@ -6,9 +6,9 @@ function generatePresentationHTML(title, link, location, date) {
     <div class="paper_description">
         <div style="width: 6rem">
             <div class="action_row">
-                <img src="/projects/main/webpage_resources/images/blank.png" alt="details">
+                <img src="/projects/old/webpage_resources/images/blank.png" alt="details">
                 <a href="${link}" target="_blank">
-                    <img src="/projects/main/webpage_resources/images/web_internet.png" alt="web link">
+                    <img src="/projects/old/webpage_resources/images/web_internet.png" alt="web link">
                 </a>
             </div>
         </div>

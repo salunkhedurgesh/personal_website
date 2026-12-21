@@ -1,5 +1,9 @@
 # svg files
 *.svg
+!/projects/sthith_defense/assets/mountain.svg
+
+# Keep the original presentation archive out of source control.
+/projects/sthith_defense/*.zip
 
 # eps files
 *.eps
